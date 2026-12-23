@@ -520,7 +520,8 @@ def make_pdf(D):
                             topMargin=1.4 * cm, bottomMargin=1.4 * cm, title="ATC recording script")
     n_takes = int(D["take"].max())
     story = [Paragraph("ATC recording script", st["Title"]),
-             Paragraph(f"{len(D)} sentences in {n_takes} takes of {C['LINES_PER_TAKE']}. Read every sentence exactly as "
+             Paragraph(f"{len(D)} sentences in {D['take'].nunique()} takes of {C['LINES_PER_TAKE']} "
+                       f"(takes {D['take'].min()}-{n_takes}). Read every sentence exactly as "
                        "written, numbers digit by digit, at a normal controller pace"
                        + (", with a short pause at each ·" if C["PAUSE_MARKS"] else "") + ".", st["BodyText"]),
              Spacer(1, 8)]
