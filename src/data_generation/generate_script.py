@@ -5,14 +5,15 @@ Steps: command mix -> template choice (count^ALPHA) -> callsign form -> slot val
 """
 CONFIG = dict(
     # ---- files -------------------------------------------------------------------------------------
-    TEMPLATE_CSV   = "template_to_generate.csv",
-    OUT_CSV        = "generated_script.csv",
-    OUT_PDF        = "generated_script.pdf",     # recording script for the speakers (set MAKE_PDF False to skip)
+    TEMPLATE_CSV   = "data/template_to_generate.csv",          # paths from the repo folder
+    OUT_CSV        = "data/generated_script_extra_12000.csv",  # original: "data/generated_script.csv"
+    OUT_PDF        = "data/generated_script_extra_12000.pdf",  # original: "data/generated_script.pdf"     # recording script for the speakers (set MAKE_PDF False to skip)
     MAKE_PDF       = True,
 
     # ---- size and randomness -----------------------------------------------------------------------
-    N_LINES        = 4500,
-    SEED           = 42,                         # same seed + same config = same script
+    N_LINES        = 12000,                      # original 4,500 script: 4500
+    SEED           = 43,                         # original 4,500 script: 42; same seed + same config = same script
+    EXCLUDE_CSV    = "data/generated_script.csv",  # original: None; earlier script: its sentences are not repeated, ids continue after it
     LINES_PER_TAKE = 25,
 
     # ---- command mix: share of lines per combination (order inside a combination follows the data) -
@@ -389,16 +390,29 @@ def main():
     cs_counts = weighted_counts([C["CS_PATTERNS"][k] for k in cs_names], n_cs, C["CS_ALPHA"])
     cs_pattern_bag = list(rng.permutation(np.array([k for k, m in zip(cs_names, cs_counts) for _ in range(m)], dtype=object)))
 
-    rows, seen = [], set()
+    # ---- sentences of an earlier script are not repeated; ids and takes continue after it
+    old = pd.read_csv(C["EXCLUDE_CSV"]).text if C["EXCLUDE_CSV"] else pd.Series([], dtype=str)
+    offset = len(old)
+    rows, seen = [], set(old)
+    cs_w = np.array([C["CS_PATTERNS"][k] for k in cs_names], dtype=float) ** C["CS_ALPHA"]
+    cs_p, n_added_cs = cs_w / cs_w.sum(), 0
     for i, (s, body, with_cs, src) in enumerate(plan):
-        for attempt in range(20):                      # avoid duplicate sentences
-            if attempt and with_cs:
+        for attempt in range(40):                      # avoid duplicate sentences
+            use_cs = with_cs or attempt >= 20          # 20 tries failed without callsign: add one (more combinations)
+            if attempt and use_cs and cs_pattern:
                 cs_pattern_bag.append(cs_pattern)      # give the unused callsign form back
-            text, lab, parts, cs_pattern, display = fill(body, with_cs, cs_pattern_bag)
+            if use_cs and not cs_pattern_bag:
+                cs_pattern_bag.append(rng.choice(cs_names, p=cs_p))
+            text, lab, parts, cs_pattern, display = fill(body, use_cs, cs_pattern_bag)
             if text not in seen:
                 break
+        if text in seen:                               # still not unique: stop, never keep a duplicate
+            raise ValueError(f"could not make a unique sentence for line {i + 1}")
+        n_added_cs += use_cs and not with_cs
+        with_cs = use_cs
         seen.add(text)
-        rows.append(dict(id=f"gen_{i + 1:05d}", take=i // C["LINES_PER_TAKE"] + 1, position=i % C["LINES_PER_TAKE"] + 1,
+        k = offset + i
+        rows.append(dict(id=f"gen_{k + 1:05d}", take=k // C["LINES_PER_TAKE"] + 1, position=k % C["LINES_PER_TAKE"] + 1,
                          text=text, display_text=display, label=lab, callsign=parts["CS"], heading=parts["HDG"], altitude=parts["ALT"],
                          speed=parts["SPD"], direct_to=parts["DCT"], commands=s, cs_pattern=cs_pattern or "none",
                          template=("<CS> " if with_cs else "") + body, template_source=src))
@@ -406,6 +420,8 @@ def main():
 
     # ------------------------------------------------------------------- checks
     assert len(D) == C["N_LINES"], "wrong number of lines"
+    assert D.text.is_unique, "duplicate sentence"
+    assert not D.text.isin(old).any(), "a sentence of the earlier script was repeated"
     assert not D.text.str.contains("<").any(), "a placeholder was left in a sentence"
     assert (D.display_text.str.replace(" · ", " ", regex=False).str.lower() == D.text).all(), \
         "display text differs from the sentence (other than capitals and pause marks)"
@@ -446,6 +462,8 @@ def main():
     print(f"\nCallsign: {(D.callsign != '-').sum()} lines;", D.cs_pattern.value_counts().to_dict())
     print("Fix use (min / max per fix):", D[D.direct_to != "-"].direct_to.value_counts().agg(["min", "max"]).to_dict())
     print("Templates used:", D.template.nunique(), "| composed lines:", (D.template_source == "composed").sum())
+    if n_added_cs:
+        print("Callsign added to make the sentence unique:", n_added_cs, "lines")
 
     D.to_csv(C["OUT_CSV"], index=False)
     outputs = [C["OUT_CSV"]]
@@ -544,6 +562,11 @@ if __name__ == "__main__":
     ap.add_argument("--templates", default=C["TEMPLATE_CSV"])
     ap.add_argument("--out", default=C["OUT_CSV"])
     ap.add_argument("--pdf", default=None, help="also write the recording script as PDF")
+    ap.add_argument("--n-lines", type=int, default=C["N_LINES"])
+    ap.add_argument("--seed", type=int, default=C["SEED"])
+    ap.add_argument("--exclude", default=C["EXCLUDE_CSV"], help="earlier script whose sentences must not be repeated")
     a = ap.parse_args()
-    C.update(TEMPLATE_CSV=a.templates, OUT_CSV=a.out, MAKE_PDF=a.pdf is not None, OUT_PDF=a.pdf or C["OUT_PDF"])
+    C.update(TEMPLATE_CSV=a.templates, OUT_CSV=a.out, MAKE_PDF=a.pdf is not None, OUT_PDF=a.pdf or C["OUT_PDF"],
+             N_LINES=a.n_lines, SEED=a.seed, EXCLUDE_CSV=a.exclude)
+    rng = np.random.default_rng(C["SEED"])            # the seed can come from the command line
     main()
