@@ -1,0 +1,107 @@
+id,text,correct,predicted,confidence
+gen_00229,niner five four one left heading zero five four,CS 9541  HDG L054,CS 9541  HDG 054,0.32
+gen_00238,uniform victor juliett proceed direct to alaxa,CS UVJ  DCT ALAXA,CS UVQ  DCT BAMAS,0.21
+gen_00240,lima tango foxtrot papa hotel turn left heading one five two,CS LTFPH  HDG L152,CS LTP  HDG L152,0.41
+gen_00249,reach five six climb flight level one one zero direct redni turn left heading two niner niner,CS REACH 56  HDG L299  ALT 11000  DCT REDNI,CS REACH 356  HDG L299  ALT 11000  DCT REDNI,0.7
+gen_00478,speed bird six seven resume own navigation kemes increase speed two four zero knots or more,CS SPEEDBIRD 67  SPD 240  DCT KEMES,CS SPEEDBIRD 672  SPD 240,0.42
+gen_00479,one one zero eight increase speed two niner zero knot,CS 1108  SPD 290,CS 1088  SPD 290,0.67
+gen_00481,sun express two six four romeo golf climb to flight level two four zero,CS SUNEXPRESS 264RG  ALT 24000,CS SUNEXPRESS 264Z  ALT 24000,0.29
+gen_00482,xray foxtrot mike lima charlie descend to flight level zero niner zero,CS XFMLC  ALT 9000,CS XFML  ALT 9000,0.27
+gen_00483,austrian seven three five five climb seven thousand feet turn right heading three two one,CS AUSTRIAN 7355  HDG R321  ALT 7000,CS AUSTRIAN 7355  HDG 321  ALT 7000,0.53
+gen_00486,marabu six mike lima proceed to barsu fly heading two six seven,CS MARABU 6ML  HDG 267  DCT BARSU,CS MARABU 65L  HDG 267  DCT BARSU,0.52
+gen_00493,iberia seven five two eight right heading two one five,CS IBERIA 7528  HDG R215,CS IBERIA 752  HDG R215,0.41
+gen_00498,postman three six niner two bravo kilo reduce speed one eight zero,CS POSTMAN 3692BK  SPD 180,CS POSTMAN 3692F  SPD 180  DCT ALAXA,0.29
+gen_00500,juliett delta echo cleared to levbu to climb flight level three one zero,CS JDE  ALT 31000  DCT LEVBU,CS JVE  ALT 31000  DCT LEVBU,0.4
+gen_00727,nesma four seven three eight foxtrot yankee resume own navigation to barsu,CS NESMA 4738FY  DCT BARSU,CS NESMA 4738  DCT BARSU,0.31
+gen_00729,sierra tango quebec hotel whiskey turn right to nibil,CS STQHW  DCT NIBIL,CS DTQ  DCT NIBIL,0.32
+gen_00730,anatolia niner one six zero climb flight level two six zero proceed direct to aspat speed two zero zero,CS ANATOLIA 9160  ALT 26000  SPD 200  DCT ASPAT,CS ANATOLIA 9160  ALT 26000  SPD 200  DCT LUPOX,0.29
+gen_00737,zulu romeo kilo descend flight level three eight zero,CS ZRK  ALT 38000,CS ZZK  ALT 38000,0.39
+gen_00746,turkish five seven zero three turn left now to letku increase speed two three zero knots turn now right heading of two zero niner,CS TURKISH 5703  HDG R209  SPD 230  DCT LETKU,CS TURKISH 5703  HDG R209  SPD 230  DCT EKSOS,0.43
+gen_00978,nesma two five one aspat,CS NESMA 251  DCT ASPAT,DCT ASPAT,0.56
+gen_00984,fedex eight zero two one thousand five hundred feet and speed one four zero,CS FEDEX 802  ALT 1500  SPD 140,CS FEDEX 8021  ALT 1500  SPD 140,0.62
+gen_00986,air cairo four niner six two whiskey tango speed two niner zero,CS AIR CAIRO 4962WT  SPD 290,CS AIR CAIRO 4962  SPD 290,0.59
+gen_00994,sun express one seven two three to increase to point eight zero or more proceed to dodas,CS SUNEXPRESS 1723  SPD M.80  DCT DODAS,CS SUNEXPRESS 1723  SPD 80  DCT DODAS,0.45
+gen_00995,air serbia niner zero six mike climb flight level one four zero proceed direct to ibaga speed three three zero,CS AIR SERBIA 906M  ALT 14000  SPD 330  DCT IBAGA,CS AIR SERBIA 9061  ALT 14000  SPD 330  DCT IBAGA,0.66
+gen_00996,sunturk eight papa kilo to left heading zero six five,CS SUNTURK 8PK  HDG L065,CS SUNTURK 8PK  HDG 065,0.37
+gen_00998,alfa oscar uniform echo golf now reduce speed one five zero knots,CS AOUEG  SPD 150,CS ACE  SPD 150,0.44
+gen_01237,corendon seven zero niner reduce to one seven zero,CS CORENDON 709  SPD 170,CS CORENDON 7Z99  SPD 170,0.56
+gen_01238,dolomiti four six one five xray whiskey reduce speed two six zero knots,CS DOLOMITI 4615XW  SPD 260,CS DOLOMITI 4615  SPD 260,0.42
+gen_01239,wizz air three eight rodis,CS WIZZAIR 38  DCT RODIS,CS WIZZAIR 38,0.56
+gen_01243,ocean four four two proceed direct to redni,CS OCEAN 442  DCT REDNI,CS OCEAN 442  DCT DEBHI,0.35
+gen_01247,anatolia eight seven zero delta sierra own navigation to bembo,CS ANATOLIA 870DS  DCT BEMBO,CS ANATOLIA 870D  DCT BEMBO,0.4
+gen_01476,victor india golf fly heading one four seven,CS VIG  HDG 147,CS VLG  HDG 147,0.6
+gen_01477,postman five niner two own navigation inbound levbu and descend flight level two three zero,CS POSTMAN 592  ALT 23000  DCT LEVBU,CS POSTMAN 592  ALT 23000  DCT BOREP,0.29
+gen_01488,swiss four six niner three proceed direct to kepom,CS SWISS 4693  DCT KEPOM,CS SWISS 4693  DCT BEMBO,0.37
+gen_01489,wizz air one echo xray heading of two three two,CS WIZZAIR 1EX  HDG 232,CS WIZZAIR 185  HDG 232,0.55
+gen_01490,mike lima echo reduce two five zero knots turn left heading two one five,CS MLE  HDG L215  SPD 250,CS UNITED YMG  HDG L215  SPD 250,0.38
+gen_01496,etihad three seven niner maintain flight level two four zero and fly heading of three four zero,CS ETIHAD 379  HDG 340  ALT 24000,CS ETIHAD 379  HDG 348  ALT 24000,0.96
+gen_01726,mike tango whiskey mach point six three or more,CS MTW  SPD M.63,CS MW  SPD M.63,0.35
+gen_01729,delta eight seven one proceed rodis own navigation direct debhi,CS DELTA 871  DCT RODIS,CS DELTA 871  DCT DEBHI,0.51
+gen_01730,united two alfa india climb flight level three five zero speed two zero zero knots,CS UNITED 2AI  ALT 35000  SPD 200,CS UNITED 255  ALT 35000  SPD 200,0.36
+gen_01737,speed bird niner two one proceed to roding,CS SPEEDBIRD 921  DCT RDG,CS SPEEDBIRD 921  DCT LONLI,0.46
+gen_01746,easy five zero set course to bolsi descend flight level four zero zero,CS EASY 50  ALT 40000  DCT BOLSI,CS EASY 50  ALT 40000  DCT MOOCE,0.32
+gen_01747,etihad eight bravo speed three four zero knots climb flight level three two zero,CS ETIHAD 8B  ALT 32000  SPD 340,CS ETIHAD 81  ALT 32000  SPD 340,0.51
+gen_01748,zulu lima papa sierra xray set course direct to letku,CS ZLPSX  DCT LETKU,CS RLSXW  DCT LETKU,0.35
+gen_01750,juliett kilo golf now own navigation to amosa,CS JKG  DCT AMOSA,CS JKG  DCT ALAXA,0.22
+gen_01978,sunturk seven three six two yankee tango proceed to levbu descend to flight level two one zero,CS SUNTURK 7362YT  ALT 21000  DCT LEVBU,CS SUNTURK 7362B  ALT 21000  DCT LEVBU,0.28
+gen_01985,anatolia four quebec echo proceed now to barob,CS ANATOLIA 4QE  DCT BAROB,CS ANATOLIA 4Q  DCT BAROB,0.4
+gen_01987,one four zero turn now right to debhi,CS 140  DCT DEBHI,CS 140  DCT REDNI,0.58
+gen_01990,speed bird five two three descend flight level two two zero proceed direct to talal speed one eight zero,CS SPEEDBIRD 523  ALT 22000  SPD 180  DCT TALAL,CS SPEEDBIRD 523  ALT 22000  SPD 180  DCT AKANU,0.52
+gen_01992,turkish eight zero six five descend two seven zero and heading zero seven zero,CS TURKISH 8065  HDG 070  ALT 27000,CS TURKISH 8065  ALT 27000,0.63
+gen_01998,aegean niner four zero one own navigation to damja increase speed two one zero knots,CS AEGEAN 9401  SPD 210  DCT DAMJA,CS AEGEAN 940  SPD 210  DCT DAMJA,0.67
+gen_02000,air france seven two niner juliett victor descend to flight level two four zero,CS AIRFRANS 729JV  ALT 24000,CS AIRFRANS 729  ALT 24000,0.34
+gen_02237,sun express three victor juliett left heading one five eight,CS SUNEXPRESS 3VJ  HDG L158,CS SUNEXPRESS 3JQ  HDG L158,0.36
+gen_02239,german air force five zero maintain two four zero,CS GERMAN AIR FORCE 50  ALT 24000,CS GERMAN AIR FORCE 50  ALT 24000  SPD 240,0.83
+gen_02247,qatari four eight turn to debhi,CS QATARI 48  DCT DEBHI,CS QATARI 48  DCT REDNI,0.45
+gen_02476,zulu bravo india delta uniform climb to altitude six thousand five hundred feet,CS ZBIDU  ALT 6500,CS RBDUG  ALT 6500,0.37
+gen_02478,sky up four three niner direct ratip,CS SKYUP 439  DCT RATIP,CS SKYUP 439  DCT PETIX,0.41
+gen_02481,quebec papa foxtrot echo hotel right heading three five eight,CS QPFEH  HDG R358,CS NAFBH  HDG R358,0.25
+gen_02484,reach eight three two fly heading of two five five,CS REACH 832  HDG 255,CS REACH 832  HDG R255,0.54
+gen_02485,ryan air yankee golf tango climb to flight level two one zero,CS RYANAIR YGT  ALT 21000,CS CYFO  ALT 21000,0.3
+gen_02487,iberia five niner sierra delta proceed own navigation to bembo,CS IBERIA 59SD  DCT BEMBO,CS IBERIA 59SDI  DCT BEMBO,0.21
+gen_02488,dolomiti three one zero and direct to exiti,CS DOLOMITI 310  DCT EXITI,CS DOLOMITI 310  DCT DEBHI,0.38
+gen_02489,speed bird eight three six lima increase speed one five zero knots,CS SPEEDBIRD 836L  SPD 150,CS SPEEDBIRD 836  SPD 150,0.48
+gen_02490,level one zero zero level three zero zero,ALT 30000,CS 100  ALT 30000,0.99
+gen_02491,direct anora,DCT ANORA,DCT TENLO,0.39
+gen_02492,delta four uniform xray turn left to rodog descend to flight level four two zero,CS DELTA 4UX  ALT 42000  DCT RODOG,CS DELTA 4UXX  ALT 42000  DCT RODOG,0.33
+gen_02496,air france seven zero one juliett foxtrot turn left heading zero zero seven,CS AIRFRANS 701JF  HDG L007,CS AIRFRANS 701  HDG L007,0.33
+gen_03226,american six six niner climb to flight level one niner zero,CS AMERICAN 669  ALT 19000,CS SUNEXPRESS 66  HDG 288,0.42
+gen_03227,proceed to anela,DCT ANELA,CS 10  HDG 015  DCT RODOG,0.22
+gen_03228,romeo delta bravo heading zero one five,CS RDB  HDG 015,CS SWISS 508  ALT 11000,0.3
+gen_03229,swiss five zero eight maintain flight level one one zero,CS SWISS 508  ALT 11000,CS FEDEX 4372  ALT 20000,0.6
+gen_03230,fedex four three seven two descend flight level two four zero,CS FEDEX 4372  ALT 24000,CS EMIRATES 437  ALT 24000,0.27
+gen_03233,eurowings seven three eight niner climb flight level zero six zero,CS EUROWINGS 7389  ALT 6000,CS ETIHAD 73  ALT 6000,0.52
+gen_03235,vueling eight five three papa uniform own navigation to dinkelsbuehl,CS VUELING 853PU  DCT DKB,CS VUELING 8533  DCT DKB,0.42
+gen_03236,resume own navigation to mooce,DCT MOOCE,DCT RATIP,0.44
+gen_03237,sky up four seven six zero climb flight level zero five zero,CS SKYUP 4760  ALT 5000,CS SPEEDBIRD 4756  ALT 5000,0.5
+gen_03238,speed bird two one continue on heading zero zero eight,CS SPEEDBIRD 21  HDG 008,CS SPEEDBIRD 7760  ALT 45000,0.3
+gen_03239,ocean four six two fly heading one six zero direct to takut,CS OCEAN 462  HDG 160  DCT TAKUT,CS SPEEDBIRD 11  HDG 008,0.38
+gen_03240,descend flight level two seven zero,ALT 27000,CS OCEAN 462  HDG 160  DCT TAKUT,0.44
+gen_03241,condor one three niner eight proceed to ereto fly heading two one one,CS CONDOR 1398  HDG 211  DCT ERETO,ALT 27000,0.74
+gen_03242,fedex seven zero five left direct to letku and reduce speed two three zero knots,CS FEDEX 705  SPD 230  DCT LETKU,CS EASY 1388  HDG 211  SPD 230  DCT ERETO,0.32
+gen_03243,sunturk three six eight turn now right to dosis,CS SUNTURK 368  DCT DOSIS,CS FEDEX 7P  ALT 12000  SPD 230  DCT ERETO,0.32
+gen_03244,lufthansa two one seven zero turn left heading one six seven,CS LUFTHANSA 2170  HDG L167,CS SUNTURK 368  DCT DOSIS,0.42
+gen_03245,anatolia niner four five november speed one seven zero or more descend flight level two one zero,CS ANATOLIA 945N  ALT 21000  SPD 170,CS LUFTHANSA 2170  HDG L167,0.45
+gen_03246,ryan air four eight two one turn left heading two zero four,CS RYANAIR 4821  HDG L204,SPD 220,0.38
+gen_03247,qatari five three golf lima climb flight level one three zero and proceed ermel,CS QATARI 53GL  ALT 13000  DCT ERMEL,CS GERMAN AIR FORCE 401  ALT 13000,0.33
+gen_03249,swiss niner zero seven four zulu descend flight level one five zero,CS SWISS 9074Z  ALT 15000,CS SWISS 907  ALT 15000,0.36
+gen_03250,reach five three eight climb flight level zero seven zero set course damja,CS REACH 538  ALT 7000  DCT DAMJA,CS REACH 53  ALT 7000,0.55
+gen_03476,air cairo six seven increase speed one six zero knots turn left heading one zero three now climb seven thousand feet,CS AIR CAIRO 67  HDG L103  ALT 7000  SPD 160,CS AIR CAIRO 67  HDG L103  SPD 160,0.4
+gen_03477,air france niner four eight three charlie speed one five zero or less,CS AIRFRANS 9483C  SPD 150,CS AIRFRANS 948  SPD 150,0.49
+gen_03478,vueling two zero maintain flight level four one zero and fly heading two two zero,CS VUELING 20  HDG 220  ALT 41000,CS VUELING 20  HDG 200  ALT 41000,0.5
+gen_03481,sun express three one niner left heading zero niner eight climb initially to flight level one three zero,CS SUNEXPRESS 319  HDG L098  ALT 13000,CS SUNEXPRESS 519  ALT 36000,0.45
+gen_03482,ivory four niner five resume own navigation to bravo alfa yankee descend to flight level zero six zero,CS IVORY 495  ALT 6000  DCT BAY,CS IVORY 495  ALT 6000  DCT MBG,0.25
+gen_03483,freebird air one two eight three now reduce speed one eight zero knots,CS FREEBIRD AIR 1283  SPD 180,CS SPEEDBIRD 223,0.33
+gen_03485,lot four eight three one thousand feet and speed two three zero,CS LOT 483  ALT 1000  SPD 230,CS LOT 5Q9  SPD 230,0.27
+gen_03486,two zero seven six direct to letku,CS 2076  DCT LETKU,CS 2076  DCT ERETO,0.58
+gen_03487,etihad niner one five turn right heading two six four,CS ETIHAD 915  HDG R264,CS IBERIA 80,0.31
+gen_03490,echo xray hotel papa kilo turn right heading zero eight eight,CS EXHPK  HDG R088,CS 4VEP  HDG R048,0.3
+gen_03491,klm eight three five seven climb flight level two eight zero or more,CS KLM 8357  ALT 28000,CS KLM 8357  ALT 28000  SPD 270,0.43
+gen_03492,american two three one cleared direct to aspat flight level two seven zero,CS AMERICAN 231  ALT 27000  DCT ASPAT,CS 2T  HDG 076  ALT 27000,0.18
+gen_03494,fedex niner two six seven zulu whiskey to increase to point eight four or less and turn left heading zero six four and direct sukad then lonli,CS FEDEX 9267ZW  HDG L064  SPD M.84  DCT SUKAD,CS FEDEX 9270  HDG L046  DCT SUKAD,0.41
+gen_03495,reach eight niner proceed direct to whiskey lima delta,CS REACH 89  DCT WLD,CS FEDEX 9267  HDG L064  SPD 280  DCT SUKAD,0.34
+gen_03496,easy seven eight six three turn right heading one three three,CS EASY 7863  HDG R133,CS REACH 89  DCT WLD,0.54
+gen_03497,air cairo five golf continue heading of three one eight,CS AIR CAIRO 5G  HDG 318,CS EASY 7863  HDG R133,0.5
+gen_03498,wizz air one zero four oscar fly heading three zero five direct eksos descend flight level two three zero,CS WIZZAIR 104O  HDG 305  ALT 23000  DCT EKSOS,CS WIZZAIR 104  HDG 305  ALT 33000  DCT ERTES,0.36
+gen_03499,turkish two niner two own navigation right turn to echo romeo lima,CS TURKISH 292  DCT ERL,CS TURKISH 292,0.41
+gen_03500,swiss five zero four cleared borep and dodas climb to flight level four two zero,CS SWISS 504  ALT 42000  DCT BOREP,CS SWISS 504  ALT 42000,0.26

@@ -1,0 +1,10 @@
+torch
+numpy
+pandas
+scipy
+librosa
+soundfile
+transformers
+huggingface_hub
+pyarrow
+reportlab

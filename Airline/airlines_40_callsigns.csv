@@ -1,0 +1,41 @@
+﻿no,group,airline,icao,callsign,source,status
+1,Flies to Nürnberg,Aegean Airlines,AEE,AEGEAN,FAA JO 7340.2 ch.3 sec.3,Verified
+2,Flies to Nürnberg,Air Cairo,MSC,AIR CAIRO,Wikipedia (List of airline codes),Check: FAA lists no callsign
+3,Flies to Nürnberg,Air France,AFR,AIRFRANS,FAA JO 7340.2 ch.3 sec.3,Verified
+4,Flies to Nürnberg,Air Serbia,ASL,AIR SERBIA,FAA JO 7340.2 ch.3 sec.3,Verified
+5,Flies to Nürnberg,AJet,TKJ,ANATOLIA,FAA JO 7340.2 ch.3 sec.3,Check: Wikipedia says ANATOLIAN
+6,Flies to Nürnberg,British Airways,BAW,SPEEDBIRD,FAA JO 7340.2 ch.3 sec.3,Verified
+7,Flies to Nürnberg,Corendon Airlines,CAI,CORENDON,FAA JO 7340.2 ch.3 sec.3,Verified
+8,Flies to Nürnberg,easyJet,EZY,EASY,FAA JO 7340.2 ch.3 sec.3,Verified
+9,Flies to Nürnberg,Eurowings,EWG,EUROWINGS,FAA JO 7340.2 ch.3 sec.3,Verified
+10,Flies to Nürnberg,Freebird Airlines,FHY,FREEBIRD AIR,FAA JO 7340.2 ch.3 sec.3,Verified
+11,Flies to Nürnberg,GP Aviation,GPX,IVORY,FAA JO 7340.2 ch.3 sec.3,Verified
+12,Flies to Nürnberg,KLM,KLM,KLM,FAA JO 7340.2 ch.3 sec.3,Verified
+13,Flies to Nürnberg,Lufthansa,DLH,LUFTHANSA,FAA JO 7340.2 ch.3 sec.3,Verified
+14,Flies to Nürnberg,Marabu,MBU,MARABU,FAA JO 7340.2 ch.3 sec.3,Verified
+15,Flies to Nürnberg,Mavi Gök Airlines,MGH,MAVI,FAA JO 7340.2 ch.3 sec.3,Verified
+16,Flies to Nürnberg,Nesma Airlines,NMA,NESMA,FAA JO 7340.2 ch.3 sec.3,Verified
+17,Flies to Nürnberg,Pegasus Airlines,PGT,SUNTURK,FAA JO 7340.2 ch.3 sec.3,Verified
+18,Flies to Nürnberg,Ryanair,RYR,RYANAIR,FAA JO 7340.2 ch.3 sec.3,Verified
+19,Flies to Nürnberg,SkyUp Airlines,SQP,SKYUP,FAA JO 7340.2 ch.3 sec.3,Verified
+20,Flies to Nürnberg,SunExpress,SXS,SUNEXPRESS,Common usage,Check: FAA lists no callsign
+21,Flies to Nürnberg,Turkish Airlines,THY,TURKISH,FAA JO 7340.2 ch.3 sec.3,Verified
+22,Flies to Nürnberg,Vueling,VLG,VUELING,FAA JO 7340.2 ch.3 sec.3,Verified
+23,Flies to Nürnberg,Wizz Air,WZZ,WIZZAIR,FAA JO 7340.2 ch.3 sec.3,Verified
+24,Passes through,Austrian Airlines,AUA,AUSTRIAN,FAA JO 7340.2 ch.3 sec.3,Verified
+25,Passes through,Condor,CFG,CONDOR,FAA JO 7340.2 ch.3 sec.3,Verified
+26,Passes through,Air Dolomiti,DLA,DOLOMITI,FAA JO 7340.2 ch.3 sec.3,Verified
+27,Passes through,Delta Air Lines,DAL,DELTA,FAA JO 7340.2 ch.3 sec.3,Verified
+28,Passes through,American Airlines,AAL,AMERICAN,FAA JO 7340.2 ch.3 sec.3,Verified
+29,Passes through,Etihad Airways,ETD,ETIHAD,FAA JO 7340.2 ch.3 sec.3,Verified
+30,Passes through,Discover Airlines,OCN,OCEAN,FAA JO 7340.2 ch.3 sec.3,Verified
+31,Passes through,Iberia,IBE,IBERIA,FAA JO 7340.2 ch.3 sec.3,Verified
+32,Passes through,LOT Polish Airlines,LOT,LOT,FAA JO 7340.2 ch.3 sec.3,Verified
+33,Passes through,Swiss,SWR,SWISS,FAA JO 7340.2 ch.3 sec.3,Verified
+34,Passes through,Emirates,UAE,EMIRATES,FAA JO 7340.2 ch.3 sec.3,Verified
+35,Passes through,United Airlines,UAL,UNITED,FAA JO 7340.2 ch.3 sec.3,Verified
+36,Passes through,Qatar Airways,QTR,QATARI,FAA JO 7340.2 ch.3 sec.3,Verified
+37,Cargo / military,FedEx Express,FDX,FEDEX,FAA JO 7340.2 ch.3 sec.3,Verified
+38,Cargo / military,DHL (European Air Transport),BCS,POSTMAN,FAA JO 7340.2 ch.3 sec.3,Verified
+39,Cargo / military,US Air Force Air Mobility Command,RCH,REACH,FAA JO 7340.2 ch.3 sec.3,Verified
+40,Cargo / military,German Air Force,GAF,GERMAN AIR FORCE,FAA JO 7340.2 ch.3 sec.3,Verified
